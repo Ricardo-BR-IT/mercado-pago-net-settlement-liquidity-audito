@@ -1,0 +1,28 @@
+{
+  "slug": "mercado-pago-net-settlement-liquidity-audito",
+  "name": "Mercado Pago Net-Settlement Liquidity Auditor",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Financial Reconciliation & Cash Flow Optimization",
+  "pitch_summary": "Automates the reconciliation of net settlements by calculating the exact impact of D+0, D+14, and D+30 liberation cycles against real-time PIX and Checkout Pro fees, identifying discrepancies between expected net payouts and actual bank deposits.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "reconcile_settlement_variance",
+    "calculate_effective_liberation_cost",
+    "generate_payout_forecast_report"
+  ],
+  "sample_payload": {
+    "transaction_id": "1234567890",
+    "liberation_days": 14,
+    "gross_amount": 1500.5,
+    "fee_percentage": 3.99,
+    "is_pix_transaction": false,
+    "expected_net_date": "2023-11-25",
+    "actual_deposit_amount": 1440.68
+  },
+  "scopes": [
+    "read",
+    "payments.read",
+    "reports.read"
+  ],
+  "payment_url": "https://buy.stripe.com/8x23cx9kdg8GaWo0VJ9MY3y"
+}
